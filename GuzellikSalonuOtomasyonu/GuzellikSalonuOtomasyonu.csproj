@@ -33,4 +33,23 @@
     </None>
   </ItemGroup>
 
+  <ItemGroup>
+    <!-- Formların Visual Studio tasarımcısında (Designer) açılabilmesi için gerekli ayarlar -->
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmKayitlar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmMusteriListesi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmRandevu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmRapor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+
 </Project>
